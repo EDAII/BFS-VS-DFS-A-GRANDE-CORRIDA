@@ -1,0 +1,5 @@
+{
+  "name": "A Grande Corrida: BFS vs DFS",
+  "description": "Uma visualização interativa de labirinto comparando os algoritmos de busca em largura (BFS) e profundidade (DFS) em tempo real.",
+  "requestFramePermissions": []
+}
