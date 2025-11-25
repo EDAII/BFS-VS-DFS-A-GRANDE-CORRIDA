@@ -2,6 +2,8 @@
 
 ## 📋 Sobre o Projeto
 
+[🎥 Vídeo Apresentação](https://youtu.be/7ZqlzRUwUCE)
+
 Este projeto é uma aplicação web interativa desenvolvida para a disciplina de **ESTRUTURAS DE DADOS 2**, com foco em **Algoritmos de Busca em Grafos**. A aplicação compara **Busca em Largura (BFS)** e **Busca em Profundidade (DFS)**, colocando-os para "competir" em um labirinto desenhado pelo usuário.
 
 O objetivo é visualizar intuitivamente como cada algoritmo explora o espaço de estados: o BFS expandindo uniformemente como uma onda, e o DFS mergulhando fundo em caminhos específicos.
@@ -13,15 +15,6 @@ O objetivo é visualizar intuitivamente como cada algoritmo explora o espaço de
 - **Rastro Vermelho (DFS):** Mostra a exploração em profundidade.
 - **Caminho Final:** Destaca o caminho encontrado pelo algoritmo vencedor.
 - **Lógica de Sobreposição:** Se ambos visitam a mesma célula, a cor do último algoritmo prevalece, permitindo ver a "disputa" por território.
-
-### 🎓 Informações Acadêmicas
-
-- **Disciplina:** Inteligência Artificial / Estrutura de Dados
-- **Assunto:** Algoritmos de Busca (Grafos)
-- **Professor:** [Nome do Professor]
-- **Discente:** [Seu Nome]
-- **Matrícula:** [Sua Matrícula]
-- **Instituição:** [Sua Instituição]
 
 ## 🛠️ Tecnologias Utilizadas
 
